@@ -1,0 +1,10 @@
+{
+  "name": "roxy-bot",
+  "version": "1.0.0",
+  "description": "Roxy WhatsApp Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
